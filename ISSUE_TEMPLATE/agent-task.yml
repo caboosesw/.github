@@ -99,3 +99,16 @@ body:
     attributes:
       label: Context and notes
       description: Links, prior art, relevant ARCHITECTURE.md sections.
+
+  - type: textarea
+    id: implementation-notes
+    attributes:
+      label: Implementation notes
+      description: Optional; the daily Gemini run fills this in once no question is open. Leads from the code, 10 lines max, no code. See docs/WORK-SIZING.md.
+      placeholder: |
+        - Checked at: <commit SHA>
+        - Start here:
+        - Reuse:
+        - Tests:
+        - Watch out:
+        - Don't build:
